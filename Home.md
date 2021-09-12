@@ -162,12 +162,12 @@ Image
 ## SUMMARY
 We have achieved the following through this Project.
 1. Develop configurable/automated PowerShell scripts to 
-  a. Upload deployment artefacts of “1 to many” target site collections in a single deployment.
-  b. Update the ListFormWebpart properties of “1 to many” target SharePoint lists across different site collections in a single deployment.
+   * Upload deployment artefacts of “1 to many” target site collections in a single deployment.
+   * Update the ListFormWebpart properties of “1 to many” target SharePoint lists across different site collections in a single deployment.
 2. Develop a custom attachments module in order ensure the Attachments functionality works like the OOB attachments functionality specifically on the NewForm.aspx and EditForm.aspx.
 3. Dynamically load external references (jQuery & Bootstrap) in the JavaScript display templates to achieve the Generic CSR UI Layout.
 
 ## REFERENCES
-https://www.codeproject.com/Articles/620110/SharePoint-Client-Side-Rendering-List-Views
-https://code.msdn.microsoft.com/office/Client-side-rendering-JS-2ed3538a
+* https://www.codeproject.com/Articles/620110/SharePoint-Client-Side-Rendering-List-Views
+* https://code.msdn.microsoft.com/office/Client-side-rendering-JS-2ed3538a
 
