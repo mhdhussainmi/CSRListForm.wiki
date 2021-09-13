@@ -1,5 +1,5 @@
 ## INTRODUCTION
-In this article, we will see how to combine several techniques such as Client-Side Rendering (CSR) and PowerShell to develop/deploy SharePoint lists, customize their layout and automate the deployment of supporting artefacts such as CSS and JS files for SharePoint 2013. This has been tested in SharePoint 2019.
+In this article, we will see how to combine several techniques such as Client-Side Rendering (CSR) and PowerShell to develop/deploy SharePoint lists, customize their layout and automate the deployment of supporting artifacts such as CSS and JS files for SharePoint 2013. This has been tested in SharePoint 2019.
 
 ## BASIC IDEA OF IMPLEMENTATION
 Imagine you have a customer who is not happy with the way the UI of the OOB List forms looks and needs customization. Generally, OOB forms have the following attributes as mentioned below. 
