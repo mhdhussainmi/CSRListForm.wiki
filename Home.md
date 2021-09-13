@@ -1,8 +1,6 @@
 ## INTRODUCTION
 In this article, we will see how to combine several techniques such as Client-Side Rendering (CSR) and PowerShell to develop/deploy SharePoint lists, customize their layout and automate the deployment of supporting artefacts such as CSS and JS files for SharePoint 2013. This has been tested in SharePoint 2019.
 
-![](https://github.com/mhdhussainmi/CSRListForm/blob/main/Images/1.png)
-
 ## BASIC IDEA OF IMPLEMENTATION
 Imagine you have a customer who is not happy with the way the UI of the OOB List forms looks and needs customization. Generally, OOB forms have the following attributes as mentioned below. 
 1. The layout is vertical in nature.
@@ -20,7 +18,8 @@ In this article, we will see how to develop Generic UI Templates and apply them 
 6. Attachments functionality is achieved even in the Newform.aspx by making modifications using JavaScript & jQuery.
 
 Below is the OOB Layout of DisplayForm.aspx of a SharePoint List Item.
-Image1
+
+![](https://github.com/mhdhussainmi/CSRListForm/blob/main/Images/1.png)
 
 ## SUPPORTING ENVIRONMENT
 CSR-JSLink is compatible with SharePoint On-Prem (2013,2016 and 2019) and SharePoint Online. In SharePoint Online CSR-JSLink works only when List experience is set to Classic Experience. List Experience can be changed in List Settings -> Advance Settings page.
@@ -39,6 +38,7 @@ Below is an idea of the steps involved and the technical process that is followe
 * Create JavaScript display templates and access the SharePoint Context objects using CSR (Client-Side Rendering) techniques. Access the SharePoint fields and default rendering controls and transform them into multiple arrays. Load all external references such as a JQuery and Bootstrap. 
 * Create HTML row templates for Metadata, Body, Picture, Attachments and Footer section. Generate the custom form layout using the row templates and the multiple arrays using JQuery and Bootstrap by performing all field and data transformations.
 * Create Package folders and place all deployment artefacts. Use SharePoint PowerShell commands to automate the deployment of artefacts to the Master page gallery of the target Site Collections and apply JSLink & Render Mode properties of the ListFormWebpart in all forms. 
+
 ![](https://github.com/mhdhussainmi/CSRListForm/blob/main/Images/2.png)
 
 ## WHAT IS JSLINK? 
@@ -94,7 +94,7 @@ PowerShell needs no new introduction but for anyone who is starting afresh in th
 ## TECHNOLOGY STACK
 Below is the technology stack that has been used to create the reusable package.
 
-![](https://github.com/mhdhussainmi/CSRListForm/blob/main/Images/8.png)
+![](https://github.com/mhdhussainmi/CSRListForm/blob/main/Images/8_new.png)
 
 ## CREATE GENERIC JSLINK FILES
 ### About CSR
